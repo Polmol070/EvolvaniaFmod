@@ -32,6 +32,9 @@
 		<relationship name="timeline">
 			<destination>{9d4554b5-c1ae-44f1-b799-b35f8f84be09}</destination>
 		</relationship>
+		<relationship name="parameters">
+			<destination>{972d3066-7e34-44c6-9ace-7eb3f80e4313}</destination>
+		</relationship>
 	</object>
 	<object class="EventMixer" id="{7bb5485d-e13e-4c26-9f97-e3a82c40c2ca}">
 		<relationship name="masterBus">
@@ -176,6 +179,11 @@
 			<destination>{bcb9377f-4c13-470e-8c41-2142e3c76e6a}</destination>
 			<destination>{d3d900d0-4291-4ed0-9257-9792ebdc92c4}</destination>
 			<destination>{010a0c34-5b4c-436b-a6ca-80ab7766eec3}</destination>
+		</relationship>
+	</object>
+	<object class="ParameterProxy" id="{972d3066-7e34-44c6-9ace-7eb3f80e4313}">
+		<relationship name="preset">
+			<destination>{89ece14f-0aa7-4f82-bb72-b7268b6566d4}</destination>
 		</relationship>
 	</object>
 	<object class="EventMixerMaster" id="{633b0475-37db-4ca8-8263-8d9d8f4fc9a5}">

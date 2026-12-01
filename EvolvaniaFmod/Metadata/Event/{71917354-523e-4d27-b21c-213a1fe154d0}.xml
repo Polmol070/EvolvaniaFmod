@@ -144,7 +144,7 @@
 	<object class="MixerBusFader" id="{53e0782c-7297-4d62-b312-4c5fcdb2ad9b}" />
 	<object class="GainEffect" id="{b91b48a9-4b49-4a6f-9459-aa48f8c7a88e}">
 		<property name="gain">
-			<value>-0.5</value>
+			<value>-2</value>
 		</property>
 	</object>
 	<object class="RandomizerModulator" id="{7b99ee03-2110-433d-87cb-0fba21d2b8fb}">
@@ -152,7 +152,7 @@
 			<value>pitch</value>
 		</property>
 		<property name="amount">
-			<value>3.125</value>
+			<value>0.208333343</value>
 		</property>
 	</object>
 	<object class="RandomizerModulator" id="{771e8dc3-7a35-4546-86b3-53d7210d5e6a}">

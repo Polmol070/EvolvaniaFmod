@@ -2640,6 +2640,7 @@
 	<object class="MixerBusEffectChain" id="{640cc13a-c18e-4ce9-bd07-7480dc8ecf31}">
 		<relationship name="effects">
 			<destination>{93455ca5-0baf-4e63-a209-37c82aa7bcb9}</destination>
+			<destination>{63ff62f2-3180-4755-bb88-4c1cd9778028}</destination>
 		</relationship>
 	</object>
 	<object class="MixerBusPanner" id="{80846af7-1f93-4bd0-b29b-572b5db543ac}" />
@@ -2834,6 +2835,7 @@
 	<object class="MixerBusEffectChain" id="{db52a95c-f227-483c-860a-79cd8c5f3a0b}">
 		<relationship name="effects">
 			<destination>{75e1a49d-1f2e-4328-9f13-cdb6f71c910c}</destination>
+			<destination>{e4a952d5-a989-4df0-acb0-6d047f080181}</destination>
 		</relationship>
 	</object>
 	<object class="MixerBusPanner" id="{ab8c7986-4bc1-4959-8b78-e5a051a5c0c6}" />
@@ -3917,6 +3919,11 @@
 		</relationship>
 	</object>
 	<object class="MixerBusFader" id="{93455ca5-0baf-4e63-a209-37c82aa7bcb9}" />
+	<object class="GainEffect" id="{63ff62f2-3180-4755-bb88-4c1cd9778028}">
+		<property name="gain">
+			<value>-2</value>
+		</property>
+	</object>
 	<object class="AutomationPoint" id="{f7c35b5e-03c6-4375-b63d-7425fe129b14}">
 		<property name="position">
 			<value>0</value>
@@ -3997,6 +4004,17 @@
 		</property>
 	</object>
 	<object class="MixerBusFader" id="{75e1a49d-1f2e-4328-9f13-cdb6f71c910c}" />
+	<object class="MultibandEqEffect" id="{e4a952d5-a989-4df0-acb0-6d047f080181}">
+		<property name="filterTypeA">
+			<value>7</value>
+		</property>
+		<property name="frequencyA">
+			<value>200</value>
+		</property>
+		<property name="gainA">
+			<value>-3</value>
+		</property>
+	</object>
 	<object class="AutomationPoint" id="{0b79eaf1-72f0-4c21-a153-1e50a1fb082c}">
 		<property name="position">
 			<value>0</value>
