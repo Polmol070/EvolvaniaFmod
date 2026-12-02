@@ -53,14 +53,17 @@
 		<property name="lateDelay">
 			<value>81</value>
 		</property>
+		<property name="HFReference">
+			<value>4000</value>
+		</property>
 		<property name="HFDecayRatio">
-			<value>80.5</value>
+			<value>54</value>
 		</property>
 		<property name="diffusion">
 			<value>69.5</value>
 		</property>
 		<property name="highCut">
-			<value>3000</value>
+			<value>2400</value>
 		</property>
 		<property name="earlyLateMix">
 			<value>70</value>
@@ -162,7 +165,7 @@
 			<value>1</value>
 		</property>
 		<property name="value">
-			<value>-9</value>
+			<value>-8</value>
 		</property>
 	</object>
 </objects>
