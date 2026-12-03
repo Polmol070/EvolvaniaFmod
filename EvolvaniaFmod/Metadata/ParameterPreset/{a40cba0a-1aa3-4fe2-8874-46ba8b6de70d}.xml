@@ -12,6 +12,9 @@
 		</relationship>
 	</object>
 	<object class="GameParameter" id="{89ece14f-0aa7-4f82-bb72-b7268b6566d4}">
+		<property name="maximum">
+			<value>2</value>
+		</property>
 		<property name="isGlobal">
 			<value>true</value>
 		</property>
@@ -19,7 +22,7 @@
 			<value>0</value>
 		</property>
 		<property name="seekSpeed">
-			<value>2</value>
+			<value>4</value>
 		</property>
 		<property name="isExposedRecursively">
 			<value>false</value>
