@@ -20,7 +20,6 @@
 			<destination>{d2c9a5d3-79f6-4134-98ab-c8a789fe3316}</destination>
 		</relationship>
 		<relationship name="snapshotProperties">
-			<destination>{a70aa903-ca6f-4eee-99f9-17d37c8cafa2}</destination>
 			<destination>{0c41c8f1-ae6a-4ad2-9ba9-95b5044a8d54}</destination>
 			<destination>{000d1d06-3264-4306-8d3a-971c92ac1533}</destination>
 			<destination>{6b71d024-bc0a-4d77-b9f5-742a70297bde}</destination>
@@ -41,17 +40,6 @@
 	<object class="MarkerTrack" id="{919c82b1-d72a-413f-9321-6e686203e7f8}" />
 	<object class="Timeline" id="{a8d379ee-5ea4-4ca1-a29b-942c74c2f33f}" />
 	<object class="SnapshotMasterTrack" id="{d2c9a5d3-79f6-4134-98ab-c8a789fe3316}" />
-	<object class="SnapshotProperty" id="{a70aa903-ca6f-4eee-99f9-17d37c8cafa2}">
-		<property name="propertyName">
-			<value>gain</value>
-		</property>
-		<property name="value">
-			<value>-9</value>
-		</property>
-		<relationship name="automatableObject">
-			<destination>{5c377112-5f67-4599-a506-bf221c9dd029}</destination>
-		</relationship>
-	</object>
 	<object class="SnapshotProperty" id="{0c41c8f1-ae6a-4ad2-9ba9-95b5044a8d54}">
 		<property name="propertyName">
 			<value>gain</value>
