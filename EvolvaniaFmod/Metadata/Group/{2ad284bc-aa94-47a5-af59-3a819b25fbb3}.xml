@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.02.00">
+	<object class="MixerGroup" id="{2ad284bc-aa94-47a5-af59-3a819b25fbb3}">
+		<property name="name">
+			<value>Others</value>
+		</property>
+		<relationship name="effectChain">
+			<destination>{0a804eb9-98e0-4f50-b998-d6e3bbc215f8}</destination>
+		</relationship>
+		<relationship name="panner">
+			<destination>{43312906-e814-4be3-a74c-283a20c0fd22}</destination>
+		</relationship>
+		<relationship name="output">
+			<destination>{35f2ac60-d3dc-4971-b502-1740e15b9250}</destination>
+		</relationship>
+	</object>
+	<object class="MixerBusEffectChain" id="{0a804eb9-98e0-4f50-b998-d6e3bbc215f8}">
+		<relationship name="effects">
+			<destination>{22fa6a78-9055-42b1-be73-0e0ac6e4e405}</destination>
+			<destination>{c66c8893-2465-4d4e-9264-fb13a7d3ee7e}</destination>
+			<destination>{013e67c5-304d-47d9-a280-84bd6ec9225a}</destination>
+			<destination>{073bf74d-08ea-4a02-9754-28b19ca6e992}</destination>
+		</relationship>
+	</object>
+	<object class="MixerBusPanner" id="{43312906-e814-4be3-a74c-283a20c0fd22}" />
+	<object class="MixerBusFader" id="{22fa6a78-9055-42b1-be73-0e0ac6e4e405}" />
+	<object class="MixerSend" id="{c66c8893-2465-4d4e-9264-fb13a7d3ee7e}">
+		<property name="level">
+			<value>-21</value>
+		</property>
+		<property name="inputFormat">
+			<value>1</value>
+		</property>
+		<relationship name="mixerReturn">
+			<destination>{328ae267-be37-4336-b8c2-f656052b1c76}</destination>
+		</relationship>
+	</object>
+	<object class="MixerSend" id="{013e67c5-304d-47d9-a280-84bd6ec9225a}">
+		<property name="level">
+			<value>-21</value>
+		</property>
+		<property name="inputFormat">
+			<value>1</value>
+		</property>
+		<relationship name="mixerReturn">
+			<destination>{2fc9a92f-d06a-413d-b99e-9a90ed70f249}</destination>
+		</relationship>
+	</object>
+	<object class="MixerSend" id="{073bf74d-08ea-4a02-9754-28b19ca6e992}">
+		<property name="level">
+			<value>-21</value>
+		</property>
+		<property name="inputFormat">
+			<value>1</value>
+		</property>
+		<relationship name="mixerReturn">
+			<destination>{18e9f0dc-9681-48b1-88ea-cb5b09972362}</destination>
+		</relationship>
+	</object>
+</objects>

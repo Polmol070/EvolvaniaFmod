@@ -20,8 +20,44 @@
 	<object class="MixerBusEffectChain" id="{531ae426-746d-4514-96b2-a736370928b2}">
 		<relationship name="effects">
 			<destination>{1f473b2d-c3ee-4abd-a0fd-d98ec47eb351}</destination>
+			<destination>{84d02bdf-2f3f-4719-ac29-27d714eb2978}</destination>
+			<destination>{81d3a05b-199d-4fd0-ac34-e9f702317874}</destination>
+			<destination>{218791d9-00ea-4acf-819d-1259e52c3b6a}</destination>
 		</relationship>
 	</object>
 	<object class="MixerBusPanner" id="{b82d2c13-f451-433b-957b-de5a16e7a0bd}" />
 	<object class="MixerBusFader" id="{1f473b2d-c3ee-4abd-a0fd-d98ec47eb351}" />
+	<object class="MixerSend" id="{84d02bdf-2f3f-4719-ac29-27d714eb2978}">
+		<property name="level">
+			<value>-21</value>
+		</property>
+		<property name="inputFormat">
+			<value>1</value>
+		</property>
+		<relationship name="mixerReturn">
+			<destination>{328ae267-be37-4336-b8c2-f656052b1c76}</destination>
+		</relationship>
+	</object>
+	<object class="MixerSend" id="{81d3a05b-199d-4fd0-ac34-e9f702317874}">
+		<property name="level">
+			<value>-21</value>
+		</property>
+		<property name="inputFormat">
+			<value>1</value>
+		</property>
+		<relationship name="mixerReturn">
+			<destination>{2fc9a92f-d06a-413d-b99e-9a90ed70f249}</destination>
+		</relationship>
+	</object>
+	<object class="MixerSend" id="{218791d9-00ea-4acf-819d-1259e52c3b6a}">
+		<property name="level">
+			<value>-21</value>
+		</property>
+		<property name="inputFormat">
+			<value>1</value>
+		</property>
+		<relationship name="mixerReturn">
+			<destination>{18e9f0dc-9681-48b1-88ea-cb5b09972362}</destination>
+		</relationship>
+	</object>
 </objects>
