@@ -59,7 +59,7 @@
 			<destination>{c2cac50f-795e-4021-94bc-04d09446b887}</destination>
 		</relationship>
 		<relationship name="output">
-			<destination>{0e522568-f2d5-4535-85aa-50126eebdd7d}</destination>
+			<destination>{154d08c5-7dee-406f-bfb7-d94d3f077ee2}</destination>
 		</relationship>
 	</object>
 	<object class="EventAutomatableProperties" id="{bb3e0575-e284-4d7d-9bdd-c36381596f41}">
@@ -72,18 +72,11 @@
 	</object>
 	<object class="MarkerTrack" id="{b7a47bac-fd88-4d3a-a5ea-159a390d45c0}" />
 	<object class="GroupTrack" id="{bb037020-f804-4922-8f06-1105c9500288}">
-		<relationship name="modules">
-			<destination>{efa49b1c-5b7b-4352-9df5-fe254f23dc80}</destination>
-		</relationship>
 		<relationship name="mixerGroup">
 			<destination>{e428acbb-561f-45a3-a52f-4a44d7fb5742}</destination>
 		</relationship>
 	</object>
-	<object class="Timeline" id="{79a8ad05-aa1f-4493-b18e-bc7f24d7a1e2}">
-		<relationship name="modules">
-			<destination>{efa49b1c-5b7b-4352-9df5-fe254f23dc80}</destination>
-		</relationship>
-	</object>
+	<object class="Timeline" id="{79a8ad05-aa1f-4493-b18e-bc7f24d7a1e2}" />
 	<object class="ActionSheet" id="{24dbdf9c-b504-4a0c-acbb-4f89d1bab437}">
 		<relationship name="modules">
 			<destination>{dff974c0-b244-4b08-ba2a-2649dad8f458}</destination>
@@ -118,17 +111,6 @@
 		</relationship>
 	</object>
 	<object class="MixerBusPanner" id="{c2cac50f-795e-4021-94bc-04d09446b887}" />
-	<object class="CommandSound" id="{efa49b1c-5b7b-4352-9df5-fe254f23dc80}">
-		<property name="length">
-			<value>2</value>
-		</property>
-		<property name="commandType">
-			<value>1</value>
-		</property>
-		<relationship name="commandTarget">
-			<destination>{fc93a832-1fb9-4736-babe-31795048dcf6}</destination>
-		</relationship>
-	</object>
 	<object class="EventMixerGroup" id="{e428acbb-561f-45a3-a52f-4a44d7fb5742}">
 		<property name="name">
 			<value>Stop</value>

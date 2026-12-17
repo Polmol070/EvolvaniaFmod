@@ -58,7 +58,7 @@
 			<destination>{90ff5872-4b77-4201-8a0f-921fd4354ba2}</destination>
 		</relationship>
 		<relationship name="output">
-			<destination>{0e522568-f2d5-4535-85aa-50126eebdd7d}</destination>
+			<destination>{f1a53da2-4f5b-4ca4-ab30-1b6f951261a8}</destination>
 		</relationship>
 	</object>
 	<object class="EventAutomatableProperties" id="{d39ce253-2497-4a69-942f-41643a037503}">
@@ -202,7 +202,7 @@
 	</object>
 	<object class="EventMixerGroup" id="{a05ff0d1-5c09-4bde-aac4-f5c71ea415ce}">
 		<property name="volume">
-			<value>-4</value>
+			<value>-6</value>
 		</property>
 		<property name="name">
 			<value>Audio 2</value>
@@ -395,7 +395,7 @@
 			<value>0</value>
 		</property>
 		<property name="curveShape">
-			<value>-0.2547189</value>
+			<value>-0.370881855</value>
 		</property>
 	</object>
 	<object class="AutomationPoint" id="{35056983-873a-4f21-9a18-2c6649daf50b}">
